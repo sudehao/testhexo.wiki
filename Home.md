@@ -1,4 +1,5 @@
-## testhexo仓库用来存放由hexo生成的站点源文件以及静态网站资源
+## 通过git来维护hexo静态站点远程仓库的流程
+### testhexo仓库用来存放由hexo生成的站点源文件以及静态网站资源
 Clone with HTTPS：`git clone https://github.com/sudehao/testhexo.git`  
 `master`分支存放`public`静态资源  
 `hexo`分支存放站点源文件以及文章资源*（设为默认分支）
